@@ -1,0 +1,580 @@
+
+/* =========================================
+   EXPENSE TRACKER - LAVENDER DREAM THEME
+   Main CSS Styling
+========================================= */
+
+
+/* ===== 1. General Settings ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website Body Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf7ff;
+    color: #30284b;
+}
+
+/* Main Dashboard Layout */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* ===== 2. Sidebar Styling ===== */
+
+.sidebar {
+    width: 250px;
+    background: #fff;
+    padding: 30px 20px;
+    border-right: 1px solid #eee5fa;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Logo and Website Name */
+.logo {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.logo-icon {
+    font-size: 42px;
+}
+
+.logo h2 {
+    font-size: 22px;
+    color: #7f5ac8;
+    line-height: 1.2;
+}
+
+.logo small {
+    font-size: 10px;
+    color: #9284aa;
+}
+
+/* Sidebar Navigation */
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Navigation Links */
+.nav-link {
+    text-decoration: none;
+    color: #625779;
+    padding: 14px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+/* Navigation Hover and Active Effect */
+.nav-link:hover,
+.nav-link.active {
+    background: #8c6aca;
+    color: white;
+    box-shadow: 0 5px 15px #d8c6f3;
+}
+
+/* Sidebar Bottom Message */
+.sidebar-note {
+    margin-top: auto;
+    background: #f2e9ff;
+    border-radius: 18px;
+    padding: 25px 15px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #7755b0;
+}
+
+
+/* ===== 3. Main Content Styling ===== */
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+/* Header Layout */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.top-header h1 {
+    font-size: 26px;
+    color: #33264d;
+}
+
+.top-header p {
+    color: #8c819e;
+    font-size: 14px;
+}
+
+/* Current Date Box */
+.header-date {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #eee5f5;
+    color: #7c61ad;
+    font-size: 14px;
+}
+
+
+/* ===== 4. Summary Cards ===== */
+
+/* Four Cards Grid */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+/* Common Card Styling */
+.summary-card {
+    padding: 22px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 5px 18px rgba(100, 70, 130, 0.06);
+}
+
+/* Individual Card Background Colors */
+.balance {
+    background: #e1f5eb;
+}
+
+.income {
+    background: #e7efff;
+}
+
+.expense {
+    background: #ffe7ed;
+}
+
+.budget {
+    background: #fff1dc;
+}
+
+/* Card Icons */
+.card-icon {
+    font-size: 30px;
+}
+
+.summary-card p {
+    font-size: 13px;
+    color: #756b87;
+}
+
+/* Card Amounts */
+.summary-card h2 {
+    font-size: 21px;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+/* Budget Progress Bar Background */
+.progress-bar {
+    height: 8px;
+    background: #ffffffa8;
+    border-radius: 20px;
+    margin: 10px 0 5px;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* Budget Progress Indicator */
+.progress {
+    height: 100%;
+    width: 0%;
+    background: #e9a73d;
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+/* Budget Percentage Text */
+.budget small {
+    font-size: 11px;
+    color: #8d7350;
+}
+
+
+/* ===== 5. Middle and Bottom Sections ===== */
+
+.middle-section,
+.bottom-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* Common Panel Styling */
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px rgba(100, 70, 130, 0.06);
+    min-width: 0;
+}
+
+/* Panel Heading */
+.panel-header {
+    margin-bottom: 20px;
+}
+
+.panel-header h2 {
+    font-size: 19px;
+    color: #493763;
+}
+
+
+/* ===== 6. Expense Chart ===== */
+
+.chart-container {
+    height: 300px;
+    max-width: 400px;
+    margin: auto;
+}
+
+
+/* ===== 7. Saving Banner ===== */
+
+.saving-banner {
+    background: linear-gradient(135deg, #f1e5ff, #fbe8f3);
+    border-radius: 22px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    gap: 15px;
+}
+
+/* Saving Banner Text */
+.saving-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: #7554a8;
+    margin-bottom: 8px;
+}
+
+/* Set Budget Button */
+.saving-text button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: white;
+    border: 1px solid #ad8bdf;
+    border-radius: 30px;
+    color: #7855b6;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.saving-text button:hover {
+    background: #8c6aca;
+    color: white;
+}
+
+/* Piggy Bank Illustration */
+.piggy {
+    font-size: clamp(60px, 9vw, 110px);
+}
+
+
+/* ===== 8. Transaction List ===== */
+
+/* Individual Transaction Row */
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #f1edf6;
+}
+
+/* Transaction Information */
+.transaction-details {
+    min-width: 0;
+}
+
+.transaction-details h4 {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.transaction-details p {
+    font-size: 11px;
+    color: #988ba9;
+    margin-top: 4px;
+}
+
+/* Transaction Amount and Action Buttons */
+.transaction-right {
+    text-align: right;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Transaction Amount */
+.transaction-amount {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Income Amount Color */
+.positive {
+    color: #28a66a;
+}
+
+/* Expense Amount Color */
+.negative {
+    color: #e76b83;
+}
+
+/* Empty Transaction Message */
+.empty-message {
+    color: #a79ab7;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+
+/* ===== 9. Edit and Delete Buttons ===== */
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 9px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Edit Button */
+.edit-btn {
+    background: #eee5ff;
+    color: #8054c7;
+}
+
+/* Delete Button */
+.delete-btn {
+    background: #ffe5ec;
+    color: #d34f70;
+}
+
+/* Button Hover Effect */
+.edit-btn:hover,
+.delete-btn:hover {
+    transform: scale(1.1);
+}
+
+
+/* ===== 10. Transaction Form ===== */
+
+/* Income and Expense Selection */
+.type-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.type-option {
+    flex: 1;
+}
+
+/* Hide Default Radio Button */
+.type-option input {
+    display: none;
+}
+
+/* Custom Radio Button Design */
+.type-option span {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid #eee4f8;
+    background: #faf7ff;
+    cursor: pointer;
+    color: #7e65a5;
+    transition: 0.3s;
+}
+
+/* Selected Radio Button */
+.type-option input:checked + span {
+    background: #8c6aca;
+    color: white;
+    border-color: #8c6aca;
+}
+
+
+/* ===== 11. Form Input Fields ===== */
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+/* Input Labels */
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #655579;
+}
+
+/* Input and Select Fields */
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e9def5;
+    border-radius: 13px;
+    outline: none;
+    background: #fff;
+    font-family: inherit;
+    color: #493763;
+}
+
+/* Input Focus Effect */
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #9b7bd1;
+    box-shadow: 0 0 0 3px #f0e7fc;
+}
+
+
+/* ===== 12. Submit Button ===== */
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #9b79d5, #7856b7);
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Submit Button Hover Effect */
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #d4c1ef;
+}
+
+
+/* ===== 13. Responsive Design ===== */
+
+/* Tablet Screen */
+@media (max-width: 1100px) {
+
+    /* Two Cards Per Row */
+    .summary-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Panels Stack Vertically */
+    .middle-section,
+    .bottom-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* Mobile Screen */
+@media (max-width: 700px) {
+
+    /* Dashboard Becomes Vertical */
+    .dashboard {
+        flex-direction: column;
+    }
+
+    /* Sidebar Full Width */
+    .sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .logo {
+        margin-bottom: 20px;
+    }
+
+    /* Navigation Links Wrap */
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        flex: 1 1 130px;
+        text-align: center;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    /* Hide Sidebar Message on Mobile */
+    .sidebar-note {
+        display: none;
+    }
+
+    /* Main Content Spacing */
+    .main-content {
+        padding: 18px;
+    }
+
+    /* One Card Per Row */
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .top-header h1 {
+        font-size: 22px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    /* Saving Banner Mobile Layout */
+    .saving-banner {
+        padding: 22px;
+    }
+
+    .saving-text h2 {
+        font-size: 20px;
+    }
+
+    /* Transaction Rows on Small Screens */
+    .transaction-item {
+        flex-wrap: wrap;
+    }
+
+}
